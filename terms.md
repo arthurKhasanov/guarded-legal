@@ -1,8 +1,8 @@
 # Terms of Use
 
-**Effective date:** July 10, 2026
+**Effective date:** December 11, 2026
 
-These Terms of Use (“Terms”) govern your use of **Guarded: Christian Focus** (“Guarded,” “the App”), provided by **Artur Khasanov**, an individual developer based in Türkiye (“we,” “us,” or “our”).
+These Terms of Use (“Terms”) govern your use of **BibleGuard: ADHD Faith Focus** (“BibleGuard,” “the App”), provided by **Artur Khasanov**, an individual developer based in Türkiye (“we,” “us,” or “our”).
 
 By downloading, accessing, or using the App, you agree to these Terms. If you do not agree, do not use the App.
 
@@ -10,7 +10,7 @@ By downloading, accessing, or using the App, you agree to these Terms. If you do
 
 ## 1. Apple license terms
 
-Guarded is distributed through Apple’s App Store. Apple’s Standard End User License Agreement (“Apple Standard EULA”) applies to your license to use the App unless Apple states otherwise:
+BibleGuard is distributed through Apple’s App Store. Apple’s Standard End User License Agreement (“Apple Standard EULA”) applies to your license to use the App unless Apple states otherwise:
 
 <https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>
 
@@ -18,13 +18,13 @@ These Terms supplement the Apple Standard EULA. If there is a conflict concernin
 
 ## 2. Eligibility
 
-You must be at least **13 years old** to use Guarded.
+You must be at least **13 years old** to use BibleGuard.
 
 If you are under the age of legal majority where you live, you may use the App only with permission from a parent or legal guardian. If local law requires parental authorization for data processing or purchases, you must obtain it.
 
 ## 3. Purpose of the App
 
-Guarded is designed to support healthier digital habits and Christian spiritual practices. Depending on the version and your subscription, the App may:
+BibleGuard is designed to support healthier digital habits and Christian spiritual practices. Depending on the version and your subscription, the App may:
 
 - help you select apps or categories to restrict;
 - display a pause, Scripture passage, prayer, devotional, reflection, or similar intervention;
@@ -32,11 +32,11 @@ Guarded is designed to support healthier digital habits and Christian spiritual 
 - personalize content based on onboarding choices;
 - provide premium features through a subscription.
 
-Guarded is a support tool. It does not guarantee that you will stop using a particular app, overcome an addiction, improve your mental health, achieve a spiritual outcome, or reach any other specific result.
+BibleGuard is a support tool. It does not guarantee that you will stop using a particular app, overcome an addiction, improve your mental health, achieve a spiritual outcome, or reach any other specific result.
 
 ## 4. Screen Time and blocking limitations
 
-Guarded relies on Apple technologies, including Family Controls, Managed Settings, Device Activity, Screen Time permissions, iOS, and compatible hardware.
+BibleGuard relies on Apple technologies, including Family Controls, Managed Settings, Device Activity, Screen Time permissions, iOS, and compatible hardware.
 
 You understand that:
 
@@ -46,20 +46,22 @@ You understand that:
 - iOS bugs, device restarts, operating-system updates, extension limits, network conditions, or other technical issues may affect functionality;
 - selected apps, websites, or categories may not always be recognized or blocked;
 - no blocking system can be guaranteed to be impossible to bypass;
-- removing Guarded, changing device settings, or disabling Screen Time authorization may disable protection.
+- removing BibleGuard, changing device settings, or disabling Screen Time authorization may disable protection.
 
 We do not guarantee uninterrupted, error-free, or absolute blocking.
 
 ## 5. Spiritual, medical, and professional disclaimer
 
-Guarded provides Scripture-based and devotional content for general informational and spiritual-support purposes.
+BibleGuard provides Scripture-based and devotional content for general informational and spiritual-support purposes.
 
-Guarded is not:
+BibleGuard is not:
 
 - a church, pastor, priest, spiritual director, or religious authority;
 - medical, psychiatric, psychological, therapeutic, or addiction-treatment care;
 - crisis, emergency, or suicide-prevention support;
 - legal or other professional advice.
+
+BibleGuard does not diagnose, treat, or monitor ADHD or any other condition. Questions about focus or ADHD in the App only personalize content. Medication reminders are a convenience feature: they can fail to arrive (for example, if notifications are turned off or the device is off), so do not rely on them as your only reminder, and always follow the instructions of your doctor or pharmacist.
 
 The App is not a substitute for qualified medical care, mental-health treatment, pastoral care, or support from trusted people in your community.
 
@@ -67,13 +69,13 @@ If you are in danger, experiencing a medical or mental-health emergency, or may 
 
 ## 6. Subscriptions
 
-Guarded may offer auto-renewable **weekly, monthly, and annual subscriptions**. The exact products, prices, currencies, features, and billing periods available to you are displayed in the App and in Apple’s purchase confirmation interface before purchase.
+BibleGuard may offer auto-renewable **weekly and annual subscriptions**. The exact products, prices, currencies, features, and billing periods available to you are displayed in the App and in Apple’s purchase confirmation interface before purchase.
 
 Payment is charged by Apple to the Apple Account used for the purchase.
 
-Subscriptions automatically renew for the applicable period unless canceled through Apple. You can manage or cancel a subscription in your Apple Account subscription settings. Deleting Guarded does not cancel a subscription.
+Subscriptions automatically renew for the applicable period unless canceled through Apple. You can manage or cancel a subscription in your Apple Account subscription settings. Deleting BibleGuard does not cancel a subscription.
 
-A free trial may be offered with the weekly subscription to eligible users. The exact trial length, eligibility, price after the trial, and renewal terms shown on the paywall and Apple purchase sheet at the time of purchase control. To avoid conversion to a paid subscription, cancel within the period required by Apple; Apple advises canceling a free or discounted trial at least 24 hours before it ends, subject to country-specific rules.
+A free trial may be offered with the annual subscription to eligible users. The exact trial length, eligibility, price after the trial, and renewal terms shown on the paywall and Apple purchase sheet at the time of purchase control. To avoid conversion to a paid subscription, cancel within the period required by Apple; Apple advises canceling a free or discounted trial at least 24 hours before it ends, subject to country-specific rules.
 
 Unused trial time may be forfeited when you purchase another subscription or offer where permitted by Apple.
 
@@ -91,7 +93,7 @@ Canceling a subscription generally prevents future renewal but does not retroact
 
 ## 8. License and acceptable use
 
-Subject to these Terms and the Apple Standard EULA, you receive a limited, personal, revocable, non-exclusive, non-transferable license to use Guarded on Apple devices you own or control as permitted by Apple.
+Subject to these Terms and the Apple Standard EULA, you receive a limited, personal, revocable, non-exclusive, non-transferable license to use BibleGuard on Apple devices you own or control as permitted by Apple.
 
 You may not:
 
@@ -104,7 +106,7 @@ You may not:
 
 ## 9. Content and intellectual property
 
-Guarded, including its software, design, branding, original text, graphics, and other original materials, is owned by or licensed to us and is protected by applicable intellectual-property laws.
+BibleGuard, including its software, design, branding, original text, graphics, and other original materials, is owned by or licensed to us and is protected by applicable intellectual-property laws.
 
 Bible translations, quotations, third-party materials, Apple technologies, and third-party trademarks remain the property of their respective owners and may be subject to separate terms or attribution requirements.
 
@@ -126,13 +128,13 @@ We do not promise that every feature will remain available forever.
 
 We may suspend or terminate access if you materially violate these Terms, misuse the App, commit fraud, threaten security, or if continued access would create legal or technical risk.
 
-You may stop using Guarded at any time. Stopping use or deleting the App does not automatically cancel an active Apple subscription.
+You may stop using BibleGuard at any time. Stopping use or deleting the App does not automatically cancel an active Apple subscription.
 
 Sections that by their nature should survive termination—including intellectual property, disclaimers, liability limitations, and dispute provisions—will survive.
 
 ## 13. Disclaimer of warranties
 
-To the maximum extent permitted by law, Guarded is provided **“as is”** and **“as available.”**
+To the maximum extent permitted by law, BibleGuard is provided **“as is”** and **“as available.”**
 
 We disclaim implied warranties of merchantability, fitness for a particular purpose, non-infringement, accuracy, availability, and uninterrupted operation.
 
@@ -144,7 +146,7 @@ To the maximum extent permitted by law, we will not be liable for indirect, inci
 
 To the maximum extent permitted by law, our total liability arising from the App or these Terms will not exceed the greater of:
 
-1. the amount you paid for Guarded during the 12 months before the event giving rise to the claim; or
+1. the amount you paid for BibleGuard during the 12 months before the event giving rise to the claim; or
 2. USD 50.
 
 These limitations do not apply where liability cannot legally be limited, including liability for fraud, willful misconduct, or certain consumer rights.

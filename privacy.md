@@ -1,179 +1,113 @@
 # Privacy Policy
 
-**Effective date:** July 10, 2026
+**Effective date:** December 11, 2026
 
-This Privacy Policy explains how **Guarded: Christian Focus** (“Guarded,” “the App”) processes information when you use the App.
+This Privacy Policy explains how **BibleGuard: ADHD Faith Focus** ("BibleGuard," "the App") processes information when you use the App.
 
-The App is provided by **Artur Khasanov**, an individual developer based in Türkiye (“we,” “us,” or “our”).
+The App is provided by **Artur Khasanov**, an individual developer based in Türkiye ("we," "us," or "our").
 
 **Contact:** [khasanovapps@gmail.com](mailto:khasanovapps@gmail.com)
 
 ## 1. Summary
 
-Guarded does not require you to create an account and does not ask for your name, email address, phone number, or payment-card details inside the App.
+- BibleGuard does not require an account. We do not ask for your email address, phone number, or payment-card details.
+- Your name (if you enter one), your Screen Time selections, your journal, and your medication reminders stay on your device. We never receive them.
+- We use four service providers: **Apple** (App Store, purchases, Screen Time), **Adapty** (subscriptions), **Amplitude** (pseudonymous product analytics), and **Sentry** (crash and error reports).
+- We do not sell your information and do not use it for advertising.
+- BibleGuard is not a medical app. It does not diagnose, treat, or monitor ADHD or any other condition.
 
-Most app-blocking settings and Screen Time information remain on your device. Guarded uses **Apple** services for purchases and Screen Time functionality and uses **Adapty** for subscription management, paywalls, onboarding analytics, and related product analytics.
+## 2. Information that stays on your device
 
-We do not sell your personal information. We do not use your information for third-party advertising.
+The App stores the following only on your device. It is not sent to us or to any service provider:
 
-## 2. Information processed on your device
+- the name you enter during onboarding;
+- apps, categories, and websites you choose through Apple's Screen Time (Family Controls). Apple represents these as opaque tokens that we cannot read;
+- blocking settings and schedules;
+- your journal and devotional history;
+- **medication reminders**: the names, doses, times, and confirmations you enter. Reminders are delivered as local notifications by your device;
+- your answer to the onboarding question about focus and ADHD;
+- theme and other settings.
 
-The App may store the following information locally on your device:
+Deleting the App removes this information from your device, subject to how iOS handles storage and backups.
 
-- theme and appearance preferences;
-- onboarding progress and answers;
-- selected goals and personalization settings;
-- app-blocking settings and schedules;
-- selections made through Apple’s Family Controls interfaces;
-- progress, devotional state, and other settings required for the App to work.
-
-Apple’s Screen Time and Family Controls frameworks use privacy-preserving, opaque tokens to represent selected apps, categories, and websites. Guarded does not transmit your Screen Time selections, app-selection tokens, usage schedules, or lists of blocked apps to us or to Adapty.
-
-Local information remains on your device unless this Policy expressly states that a category is also transmitted to Adapty. Removing the App generally removes information stored in the App’s local container, subject to how iOS manages device storage and backups.
-
-## 3. Onboarding answers and events
-
-Guarded may process answers and actions you provide during onboarding, such as:
-
-- goals and reasons for using the App;
-- theme and content preferences;
-- digital-habit preferences;
-- faith-related preferences;
-- onboarding steps viewed or completed;
-- permission and setup progress;
-- whether you reached or viewed a paywall.
-
-These items may be stored locally and may also be sent to Adapty as pseudonymous attributes or events so that we can personalize the experience, understand the onboarding funnel, test different onboarding or paywall experiences, and improve the App.
-
-Some optional answers may reveal religious beliefs or personal habits, which may be treated as sensitive information under applicable law. Where explicit consent is legally required, Guarded will request it before transmitting such information to Adapty. You may withdraw consent by contacting us. Withdrawal does not affect processing that occurred before withdrawal.
-
-Guarded does not maintain user accounts, so onboarding information sent to Adapty is not intentionally associated with your name or email address.
-
-## 4. Subscription and purchase information
-
-Purchases are processed by Apple through the App Store. We do not receive your full payment-card number or Apple Account password.
-
-Apple and Adapty may provide or process information such as:
-
-- subscription product and plan;
-- purchase, renewal, expiration, cancellation, refund, and trial status;
-- transaction and original transaction identifiers;
-- purchase date, price, currency, and App Store storefront;
-- entitlement and subscription-access status.
-
-We use this information to validate purchases, provide premium access, restore purchases, display appropriate offers, and understand subscription performance.
-
-## 5. Technical and usage information processed through Adapty
-
-Depending on the Adapty SDK configuration and device permissions, Adapty may process:
-
-- a pseudonymous Adapty profile or app-instance identifier;
-- device and application identifiers, including identifiers made available by Apple;
-- device model, operating-system version, app version, language, and locale;
-- IP address and approximate country or region;
-- app installation and launch timestamps;
-- paywall impressions, onboarding interactions, and purchase-related events;
-- other pseudonymous events or attributes that we intentionally configure.
-
-We use Adapty for app functionality, subscription administration, product personalization, analytics, A/B testing, and paywall or onboarding optimization.
-
-Adapty’s end-user privacy information is available at:
-<https://adapty.io/end-users-privacy/>
-
-## 6. How we use information
-
-We process information to:
-
-- provide and operate Guarded;
-- apply your settings and personalize content;
-- enable Apple Screen Time and Family Controls features;
-- validate purchases and manage subscription access;
-- restore purchases;
-- measure onboarding and paywall performance;
-- test and improve the App;
-- prevent misuse and protect the App’s integrity;
-- comply with legal obligations and respond to lawful requests.
-
-Depending on your location, our legal bases may include:
-
-- performance of a contract or steps requested before entering a contract;
-- our legitimate interests in operating, securing, and improving the App;
-- your consent, including explicit consent where required for sensitive information;
-- compliance with legal obligations.
-
-## 7. Service providers and disclosures
-
-We may disclose information only as described below.
+## 3. Information sent to service providers
 
 ### Apple
 
-Apple provides the App Store, StoreKit purchases, subscription management, device services, and Screen Time frameworks. Apple processes information under its own privacy terms.
+Apple provides the App Store, in-app purchases, subscription management, notifications, and the Screen Time frameworks. Apple processes information under its own privacy policy. We do not receive your Apple Account password or full payment details.
 
-### Adapty
+### Adapty (subscriptions)
 
-Adapty provides subscription infrastructure, purchase validation, paywalls, onboarding tools, analytics, segmentation, and A/B testing. Adapty processes information on our behalf according to our configuration and its applicable agreements.
+Adapty validates purchases and tells the App whether you have an active subscription. Adapty may process a pseudonymous profile identifier, device and app information (model, OS version, app version, language, locale, country or region), IP address, purchase and subscription status, transaction identifiers, price, storefront, and paywall views.
+
+Adapty's end-user privacy information: <https://adapty.io/end-users-privacy/>
+
+### Amplitude (product analytics)
+
+Amplitude helps us understand how the App is used so we can improve it. We send events such as screens viewed, onboarding steps completed, settings changed, paywall views, and whether App Lock moments were completed.
+
+Events are linked to a random identifier created by the App, not to your name or email. IP-address collection is turned off in our Amplitude configuration.
+
+Some onboarding answers are sent with these events: age range, sex, goals, screen-time estimate, faith-related preferences (for example, how often you pray, your denomination, and how you describe your relationship with God), obstacles you selected, and the apps you find most distracting. Some of these answers may reveal religious beliefs. We send them only to understand which parts of the App help which people. We never send your name, your journal, your medication information, or your answer about ADHD.
+
+Amplitude privacy policy: <https://amplitude.com/privacy>
+
+### Sentry (crash and error reports)
+
+When the App crashes or hits an error, Sentry receives a technical report: the error and stack trace, app version, device model, OS version, and the steps that led to the error. We configured Sentry not to attach personal identifiers, and we filter reports to remove personal data before they are sent.
+
+Sentry privacy policy: <https://sentry.io/privacy/>
 
 ### Legal and safety disclosures
 
-We may disclose information when reasonably necessary to comply with law, legal process, or enforceable government requests; protect users, the public, our rights, or our property; investigate fraud or security issues; or transfer the App as part of a business reorganization or sale, subject to applicable law.
+We may disclose information when reasonably necessary to comply with law, legal process, or enforceable government requests; to protect users, the public, or our rights; to investigate fraud or security issues; or as part of a sale or reorganization of the App, subject to applicable law.
 
-## 8. No sale or advertising use
+## 4. How and why we use information
 
-We do not sell personal information.
+We use information to:
 
-We do not share personal information for cross-context behavioral advertising and do not use personal information to show third-party advertisements inside Guarded.
+- provide the App and its subscription features;
+- validate purchases and restore them;
+- understand and improve onboarding, content, and the paywall;
+- find and fix crashes and errors;
+- keep the App secure and prevent misuse;
+- meet legal obligations.
 
-## 9. Retention
+Depending on where you live, our legal bases are: performance of a contract (providing the App and your subscription), our legitimate interests (improving and securing the App), your consent where the law requires it, and compliance with legal obligations.
 
-Information stored locally remains on your device until it is deleted through available App controls, reset by the App, or removed with the App, subject to iOS storage and backup behavior.
+## 5. No sale, no advertising
 
-Information processed by Adapty is retained for as long as reasonably necessary to provide subscription and analytics services, comply with law, resolve disputes, prevent fraud, and enforce agreements. We may retain aggregated or de-identified information that no longer reasonably identifies a user.
+We do not sell personal information. We do not share it for cross-context behavioral advertising, and the App shows no third-party ads.
 
-You may request deletion of information associated with your Adapty profile by contacting us. Because Guarded has no accounts, we may need a pseudonymous app or Adapty profile identifier, transaction information, or other limited details to locate the correct record.
+## 6. Retention
 
-## 10. International transfers
+Information on your device stays until you delete it in the App or delete the App.
 
-We and our service providers may process information in countries other than the country where you live. Where required, transfers are protected by appropriate legal safeguards, contractual protections, or recognized transfer frameworks.
+Service providers keep information only as long as needed for the purposes above. Amplitude analytics and Sentry reports are kept for a limited period under each provider's retention settings and are then deleted or kept only in aggregated form.
 
-## 11. Your privacy rights
+## 7. Your rights
 
-Depending on your location, you may have rights to:
+Depending on your location, you may have the right to access, correct, delete, or receive a copy of your information; to restrict or object to processing; to withdraw consent; and to complain to a data-protection authority.
 
-- request access to personal information;
-- request correction or deletion;
-- restrict or object to certain processing;
-- receive a portable copy of information;
-- withdraw consent;
-- lodge a complaint with a data-protection authority;
-- appeal a refusal of a privacy request where applicable.
+Because BibleGuard has no accounts, we cannot identify you by name. To make a request, email [khasanovapps@gmail.com](mailto:khasanovapps@gmail.com). We may ask for details that help us find your pseudonymous records, such as an App Store transaction ID.
 
-To submit a request, email [khasanovapps@gmail.com](mailto:khasanovapps@gmail.com). We may ask for limited information necessary to verify and fulfill the request.
+## 8. International transfers
 
-These rights may be subject to legal exceptions. We will not discriminate against you for exercising applicable privacy rights.
+Our service providers may process information outside your country, including in the United States and the European Union. Where required, transfers rely on appropriate safeguards such as standard contractual clauses.
 
-## 12. Children and teenagers
+## 9. Children
 
-Guarded is intended for users aged **13 and older**.
+BibleGuard is intended for users aged **13 and older**. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has used the App, contact us and we will delete what we can.
 
-We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided information through the App, contact us so that we can investigate and delete it where appropriate.
+## 10. Security
 
-Where local law requires parental or guardian authorization for a teenager to consent to data processing, the user must obtain that authorization before using features that involve consent-based processing.
+We use reasonable technical and organizational measures to protect information. No method of transmission or storage is completely secure.
 
-## 13. Security
+## 11. Changes
 
-We use reasonable administrative and technical measures designed to protect information. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security.
+We may update this Policy when the App or the law changes. We will update the effective date above and give additional notice where required.
 
-## 14. Third-party links and content
-
-The App may link to Apple, Adapty, support pages, legal pages, or other third-party resources. Their privacy practices are governed by their own policies.
-
-## 15. Changes to this Policy
-
-We may update this Privacy Policy when the App, our data practices, or legal requirements change. We will update the effective date and provide additional notice where required.
-
-## 16. Contact
-
-For privacy questions or requests:
+## 12. Contact
 
 **Artur Khasanov**  
 Email: [khasanovapps@gmail.com](mailto:khasanovapps@gmail.com)  

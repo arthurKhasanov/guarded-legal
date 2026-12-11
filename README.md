@@ -1,6 +1,6 @@
-# Guarded Legal
+# BibleGuard Legal
 
-Legal documents for Guarded: Christian Focus.
+Legal documents for BibleGuard: ADHD Faith Focus.
 
 - [Privacy Policy](privacy.html)
 - [Terms of Use](terms.html)
